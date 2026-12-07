@@ -11,7 +11,7 @@ Data-driven study of the Lisbon short-term rental market (Airbnb), built from th
 | `Pré-traitement/` (`Part_A.ipynb`) | **A. Pre-processing** | Data cleaning: scope and data governance, initial exploration, type harmonisation, imputation, duplicates and outliers, post-cleaning quality checks. |
 | `Analyse du marché/` (`Part_B.ipynb`) | **B. The market** | Feature engineering, joins, and answers to four questions: market size and dynamics, competition (individuals vs professionals), where to invest, and the legal framework. |
 | `Prise de décision/` (`Part_C.ipynb`) | **C. The winning product** | Amenity price premiums at similar capacity, price / occupancy trade-off, profile of the most profitable listings, choice of property and costs. |
-| `Analyse des commentaires/` (`Part_D.ipynb`) | **D. Review analysis ** | Language detection and choice of the English corpus, word clouds, n-grams, specificities per neighbourhood, lexical score. |
+| `Analyse des commentaires/` (`Part_D.ipynb`) | **D. Review analysis** | Language detection and choice of the English corpus, word clouds, n-grams, specificities per neighbourhood, lexical score. |
 | `streamlit/` | **E. Interactive dashboard** | `app.py`: Streamlit app with filters on neighbourhood, housing type, capacity and multi-listing hosts. `E_Streamlit.ipynb`: launches the app on Google Colab. `requirements.txt`: minimal dependencies to run the app only. `Streamlit.mp4`: video demo. |
 | `Note de décision.pdf` | | Final decision note. |
 | `Diapo.pptx` | | Presentation slides. |
