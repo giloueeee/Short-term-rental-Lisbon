@@ -1,6 +1,4 @@
 # Investing in Short-Term Rentals in Lisbon
-
-![Faut-il investir à Lisbonne ? Location courte durée : marché, réglementation, produit et avis voyageurs.]
 <p align="center">
   <img src="Image/Couverture.jpg" width="450" />
 </p>
