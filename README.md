@@ -1,8 +1,8 @@
 # Investing in Short-Term Rentals in Lisbon
 
-![Faut-il investir à Lisbonne ? Location courte durée : marché, réglementation, produit et avis voyageurs.](Couverture.jpg)
+![Faut-il investir à Lisbonne ? Location courte durée : marché, réglementation, produit et avis voyageurs.]
 <p align="center">
-  <img src="Image/Couverture.jpg" width="200" />
+  <img src="Image/Couverture.jpg" width="450" />
 </p>
 Data-driven study of the Lisbon short-term rental market (Airbnb), built from the [Inside Airbnb](https://insideairbnb.com/get-the-data/) open data (snapshot of 19 September 2026, licence CC BY 4.0). The goal is to help an investor decide where to invest and which product to offer.
 
